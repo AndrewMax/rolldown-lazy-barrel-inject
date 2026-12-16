@@ -1,0 +1,14 @@
+{
+    "name": "rolldown-lazy-barrel-inject-repro",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "node build.mjs",
+        "build:off": "node build.mjs off"
+    },
+    "dependencies": {
+        "cjs-lib": "file:./packages/cjs-lib",
+        "process-shim": "file:./packages/process-shim",
+        "rolldown": "1.5.1"
+    }
+}
